@@ -16,15 +16,13 @@
 
 
 <div align="center">
-🔭 I’m currently working on <b>My Dream Project</b>
+🔭 I’m currently working on <b>My Dream Projects</b>
 
 🌱 I’m currently learning **AI & ML**
 
  👨‍💻 All of my projects are available at [https://github.com/Nil369?tab=repositories](https://github.com/Nil369?tab=repositories)
 
-📫 How to reach me **📧halderakash872@gmail.com**
-
-🌐 My Portfolio **https://akash-halder-portfolio.vercel.app/**
+🌐 My Portfolio **https://www.akashhalder.in/**
 
  ⚡ Fun fact **I am funny 😅**
 
@@ -36,8 +34,7 @@
 <a href="https://www.linkedin.com/in/akash-halder-nil/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akash halder" height="30" width="40" /></a>
 <a href="https://www.facebook.com/profile.php?id=61552058360601&ref=xav_ig_profile_web" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="akash halder" height="30" width="40" /></a>
 <a href="https://www.instagram.com/akash_halder8043/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="akash_halder8043" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/u/nil369" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aksh" height="30" width="40" /></a>
-<a href="https://akash-halder-portfolio.vercel.app/" target="blank"><img align="center" src="https://akash-halder-portfolio.vercel.app/logo.svg" alt="aksh" height="30" width="40" /></a>
+<a href="https://www.akashhalder.in/" target="blank"><img align="center" src="https://www.akashhalder.in/favicon.ico" alt="akash" height="30" width="30" /></a>
 </p>
 <hr>
 
