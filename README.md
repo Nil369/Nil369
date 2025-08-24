@@ -1,5 +1,5 @@
 
-<img width="2000" height="600" alt="github_skills_banner" src="https://github.com/user-attachments/assets/13bd6c6c-f89c-40b9-8676-640a684d4c21" />
+<img width="2000" height="600" alt="github_skills_banner" src="https://github.com/user-attachments/assets/69c10806-17d1-4f12-b99d-7b4f0022c1b4" />
 
 
 <hr>
