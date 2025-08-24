@@ -1,4 +1,5 @@
-![skills_banner](https://github.com/Nil369/Nil369/assets/148447931/8aa12f54-dc92-48d4-a88c-243b7586bd26)
+
+<img width="2000" height="600" alt="github_skills_banner" src="https://github.com/user-attachments/assets/13bd6c6c-f89c-40b9-8676-640a684d4c21" />
 
 
 <hr>
@@ -7,7 +8,6 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=3500&lines=Hi+There!+👋;+I'm+Akash+Halder;+A+Full+Stack+Web+Developer+🧑🏻‍💻;+A+Data+Analyst📊;+A+Data+Scientiest📈;+&+an+AIML+Engineer;" />
 </h1>
 
- [![Akash's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=nil369&bg_color=0d1117&color=708090&line=139ae1&point=ffffff&area=true&hide_border=true)](https://github.com/Nil369/)
 
 <img align="center" alt="coding" width="1000" src="https://i.redd.it/n8agw6z2smyb1.gif">
 
@@ -20,9 +20,9 @@
 
 🌱 I’m currently learning **AI & ML**
 
- 👨‍💻 All of my projects are available at [https://github.com/Nil369?tab=repositories](https://github.com/Nil369?tab=repositories)
+👨‍💻 All of my projects are available at [https://github.com/Nil369?tab=repositories](https://github.com/Nil369?tab=repositories)
 
-🌐 My Portfolio **https://www.akashhalder.in/**
+🌐 My Portfolio **https://www.akashhalder.in/portfolio**
 
  ⚡ Fun fact **I am funny 😅**
 
