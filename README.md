@@ -73,18 +73,6 @@ const akash = {
 
 ---
 
-## ⭐ Featured Projects
-
-| Project | What it is | Stack | Stars |
-| :-- | :-- | :-- | :-- |
-| 📝 **[Aksha Doc](https://github.com/Nil369/aksha-md-editor)** | Markdown editor with a styled-HTML notes/handbook template system | HTML · CSS · JavaScript | ![Stars](https://img.shields.io/github/stars/Nil369/aksha-md-editor?style=flat&logo=github&color=0e75b6) |
-| 📊 **Fast Track** | SaaS-style dashboard UI | HTML · CSS | |
-| 🎬 **Anime Zone** | Terminal wrapper around `ani-cli` with a one-command `watch` installer for Linux, macOS and Windows | Bash · PowerShell | |
-| 🔐 **Animated Login Form** | Animated login/register UI built for my YouTube tutorial | HTML · CSS | |
-
-> 📂 More at **[github.com/Nil369?tab=repositories](https://github.com/Nil369?tab=repositories)**
-
----
 
 ## 📈 GitHub Stats
 
@@ -96,8 +84,6 @@ const akash = {
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nil369&theme=tokyonight" width="49%" alt="Profile details" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nil369&theme=tokyonight" width="49%" alt="Repos per language" />
-
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=nil369&bg_color=0d1117&color=708090&line=139ae1&point=ffffff&area=true&hide_border=true)](https://github.com/Nil369/)
 
 </div>
 
